@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://wisewong.com/projects/wise-ppt/"><strong>在线预览完整画册</strong></a> ·
   <a href="#效果预览">效果预览</a> ·
   <a href="#资产目录">资产目录</a> ·
   <a href="#快速开始">快速开始</a>
@@ -43,7 +44,7 @@
 
 当前版式、组件和图标以本地 Catalog 可见内容为唯一权威，机器 manifest 只是它的确定性投影，不在 README 手抄动态数量。
 
-这是几张示例，完整画册请访问：[https://wisewong.com/projects/wise-ppt/](https://wisewong.com/projects/wise-ppt/)
+以下是部分示例，更多版式、组件和图标见[在线画册](https://wisewong.com/projects/wise-ppt/)。
 
 ### 非关系页
 
