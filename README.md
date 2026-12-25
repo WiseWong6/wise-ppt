@@ -186,11 +186,8 @@
 
 ## Star 增长趋势
 
-<a href="https://www.repostars.dev/?repos=WiseWong6/wise-ppt">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.repostars.dev/api/og?repos=WiseWong6/wise-ppt&amp;theme=dark">
-    <img src="https://www.repostars.dev/api/og?repos=WiseWong6/wise-ppt&amp;theme=light" width="100%" alt="Wise PPT 的 GitHub Star 增长趋势">
-  </picture>
+<a href="https://www.star-history.com/?repos=WiseWong6%2Fwise-ppt&amp;type=date&amp;legend=top-left">
+  <img src="https://api.star-history.com/svg?repos=WiseWong6/wise-ppt&amp;type=date&amp;legend=top-left" width="100%" alt="Wise PPT 的 GitHub Star 增长趋势">
 </a>
 
 ## License
